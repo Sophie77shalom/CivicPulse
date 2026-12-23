@@ -1,0 +1,379 @@
+{
+  "version": 1,
+  "app": {
+    "name": "CivicPulse",
+    "tagline": "Neighborhood issues in. Prioritized action out.",
+    "subtitle": "Low-data community triage",
+    "heroTitle": "Something need attention?",
+    "heroBody": "Flag a local issue in under 30 seconds. No account, no long forms. Reports save before AI looks at them and keep working on a weak connection.",
+    "reportExamples": [
+      "Live wire hanging by the Stage 2 bus stop",
+      "Ramp blocked at the library entrance",
+      "Water point at Northgate is empty"
+    ],
+    "reportExamplesSw": [
+      "Waya ya umeme inaning'inia kwenye kituo cha basi Stage 2",
+      "Maji yanapita kwenye mtaro karibu na soko",
+      "Daraja la Riverside limejaa taka"
+    ],
+    "impactTitle": "Community Impact Log",
+    "impactSubtitle": "Resolved tickets with the note that proves the fix.",
+    "locale": "en-US"
+  },
+  "zones": [
+    {
+      "id": "stage-2",
+      "label": "Stage 2 · Market Square",
+      "hint": "Bus stops, stall row, main crossing",
+      "keywords": ["stage 2", "stage two", "market", "market square", "stall", "bus stop", "bus shelter", "crossing", "soko"]
+    },
+    {
+      "id": "riverside",
+      "label": "Riverside Park",
+      "hint": "Footbridge, 4th Avenue underpass, river path",
+      "keywords": ["riverside", "footbridge", "bridge", "underpass", "4th ave", "fourth avenue", "river", "river path", "mto", "daraja"]
+    },
+    {
+      "id": "elm",
+      "label": "Elm Ward · Library",
+      "hint": "Elm Walk, Maple Street, public library",
+      "keywords": ["elm", "elm walk", "maple", "maple street", "library", "bike lane", "clinic", "maktaba"]
+    },
+    {
+      "id": "northgate",
+      "label": "Northgate Transit Hub",
+      "hint": "Transit concourse, accessible entrance, water point",
+      "keywords": ["northgate", "transit", "concourse", "bus station", "water point", "east exit", "kituo"]
+    },
+    {
+      "id": "greenfield",
+      "label": "Greenfield Settlement",
+      "hint": "Primary school, clinic, community hall",
+      "keywords": ["greenfield", "school", "primary school", "community hall", "settlement", "kitchen gate", "shule"]
+    }
+  ],
+  "categories": [
+    {
+      "id": "safety",
+      "label": "Safety hazard",
+      "icon": "zap",
+      "description": "Live wires, gas, fire, structural danger",
+      "keywords": ["live wire", "power line", "electric", "gas", "fire", "smoke", "collapse", "spark", "injur", "danger", "shock", "structure", "waya", "umeme", "moto", "gesi"]
+    },
+    {
+      "id": "infrastructure",
+      "label": "Infrastructure",
+      "icon": "wrench",
+      "description": "Roads, drains, lights, water access",
+      "keywords": ["pothole", "drain", "flood", "pipe", "road", "streetlight", "street light", "water main", "sinkhole", "pavement", "culvert", "broken", "shimo", "barabara", "mfereji", "mtaro", "maji", "bomba"]
+    },
+    {
+      "id": "supplies",
+      "label": "Resource need",
+      "icon": "package",
+      "description": "Water, food, medicine, shelter supplies",
+      "keywords": ["water point", "no water", "out of water", "food", "medicine", "supplies", "blanket", "shelter", "empty", "tanker", "maji", "chakula", "dawa"]
+    },
+    {
+      "id": "accessibility",
+      "label": "Accessibility",
+      "icon": "accessibility",
+      "description": "Ramps, lifts, step-free routes",
+      "keywords": ["ramp", "wheelchair", "lift", "elevator", "step-free", "step free", "accessible", "handrail", "blocked entrance", "ngazi", "njia"]
+    },
+    {
+      "id": "environment",
+      "label": "Sanitation",
+      "icon": "trash",
+      "description": "Waste, standing water, public hygiene",
+      "keywords": ["bin", "litter", "garbage", "trash", "sewage", "waste", "graffiti", "weeds", "overflowing", "smell", "taka", "uchafu", "harufu"]
+    }
+  ],
+  "team": [
+    {
+      "name": "Demo Coordinator",
+      "role": "Trip coordinator"
+    },
+    {
+      "name": "Amara K.",
+      "role": "Field lead"
+    },
+    {
+      "name": "Diego M.",
+      "role": "Sanitation lead"
+    },
+    {
+      "name": "Amina O.",
+      "role": "Volunteer coordinator"
+    }
+  ],
+  "urgency": {
+    "critical": {
+      "label": "Critical",
+      "description": "Immediate danger to life, health, or essential access",
+      "responseTarget": "Respond now",
+      "responseMinutes": 60
+    },
+    "high": {
+      "label": "High",
+      "description": "Serious disruption that needs a same-day response",
+      "responseTarget": "Within 4 hours",
+      "responseMinutes": 240
+    },
+    "medium": {
+      "label": "Medium",
+      "description": "A real issue that can be scheduled this week",
+      "responseTarget": "Within 2 days",
+      "responseMinutes": 2880
+    },
+    "low": {
+      "label": "Low",
+      "description": "Nuisance or cosmetic issue with no safety risk",
+      "responseTarget": "This week",
+      "responseMinutes": 10080
+    }
+  },
+  "rules": {
+    "criticalKeywords": [
+      "live wire",
+      "live power",
+      "power line",
+      "electroc",
+      "gas leak",
+      "gas smell",
+      "smell of gas",
+      "on fire",
+      "flames",
+      "smoke",
+      "collapse",
+      "collapsed",
+      "trapped",
+      "injur",
+      "bleeding",
+      "explosion",
+      "sparking",
+      "sparks",
+      "waya",
+      "moto",
+      "gesi",
+      "mlipuko"
+    ],
+    "highKeywords": [
+      "flood",
+      "water main",
+      "no water",
+      "out of water",
+      "water point",
+      "blocked drain",
+      "overflowing",
+      "broken glass",
+      "sharp",
+      "wheelchair",
+      "ramp blocked",
+      "lift out",
+      "elevator",
+      "outage",
+      "unsafe",
+      "debris",
+      "fallen tree",
+      "sinkhole",
+      "sewage",
+      "mafuriko",
+      "hakuna maji",
+      "mtaro",
+      "imejaa",
+      "imevunjika"
+    ],
+    "lowKeywords": [
+      "graffiti",
+      "litter",
+      "cosmetic",
+      "noise",
+      "bin",
+      "weeds",
+      "faded sign",
+      "paint",
+      "taka",
+      "uchafu"
+    ],
+    "duplicateThreshold": 0.55
+  },
+  "ai": {
+    "persona": "You are the triage desk for CivicPulse, a neighborhood civic response team. You turn messy, multilingual, voice-to-text resident reports into clean action tickets for volunteer coordinators.",
+    "normalizationGuide": "Write a specific action headline in sentence case, 6 to 90 characters. Name the object, the place, and the risk. If the report is in Swahili, Sheng, or mixed language, translate the headline to clear English but keep place names exactly. No emojis, no first person, no trailing period.",
+    "urgencyGuide": "Critical: immediate danger to life or health. High: essential access or safety is seriously disrupted and needs a same-day fix. Medium: a real issue that can be scheduled. Low: cosmetic or nuisance only. Prefer the lower level when evidence is ambiguous.",
+    "dedupeGuide": "Merge only when a candidate describes the same physical issue at the same place. Different problems in the same zone are separate tickets. Copy the candidate id exactly; otherwise return null.",
+    "maxCandidates": 12
+  },
+  "seed": [
+    {
+      "ref": "CP-2201",
+      "minutesAgo": 38,
+      "rawText": "pole wire hanging near stage 2 dark as hell people walking right under it",
+      "title": "Live power line hanging over Stage 2 bus stop",
+      "categoryId": "safety",
+      "zoneId": "stage-2",
+      "landmark": "Beside the bus shelter at Market Square",
+      "urgency": "critical",
+      "rationale": "Exposed live conductor above a busy transit stop — immediate electrocution risk.",
+      "status": "open",
+      "reportCount": 3
+    },
+    {
+      "ref": "CP-2207",
+      "minutesAgo": 26,
+      "rawText": "strong gas smell by the school kitchen gate since this morning",
+      "title": "Gas smell near Greenfield school kitchen",
+      "categoryId": "safety",
+      "zoneId": "greenfield",
+      "landmark": "Primary school, kitchen service gate",
+      "urgency": "critical",
+      "rationale": "Possible gas leak next to a school kitchen — clear the area and call the utility.",
+      "status": "open",
+      "channel": "whatsapp",
+      "reportCount": 1,
+      "followUpInDays": 0
+    },
+    {
+      "ref": "CP-2202",
+      "minutesAgo": 95,
+      "rawText": "water up to ankles at 4th ave underpass, drain is full of leaves",
+      "title": "Flooded underpass after storm drain blocked",
+      "categoryId": "infrastructure",
+      "zoneId": "riverside",
+      "landmark": "4th Avenue underpass",
+      "urgency": "high",
+      "rationale": "Standing water blocks the main pedestrian route and is still rising.",
+      "status": "in_progress",
+      "reportCount": 2,
+      "assignee": "Amara K.",
+      "firstResponseMinutes": 20,
+      "followUpInDays": 1
+    },
+    {
+      "ref": "CP-2203",
+      "minutesAgo": 150,
+      "rawText": "the water dispenser at northgate is empty since morning, families waiting",
+      "title": "Drinking water point at Northgate is empty",
+      "categoryId": "supplies",
+      "zoneId": "northgate",
+      "landmark": "Northgate transit hub, east exit",
+      "urgency": "high",
+      "rationale": "Shared water supply is out during a heat advisory, with families waiting.",
+      "status": "open",
+      "channel": "sms",
+      "reportCount": 4,
+      "followUpInDays": 2
+    },
+    {
+      "ref": "CP-2205",
+      "minutesAgo": 420,
+      "rawText": "ramp at library north door is full of rubble, wheelchair users can't get in",
+      "title": "Library wheelchair ramp blocked by construction debris",
+      "categoryId": "accessibility",
+      "zoneId": "elm",
+      "landmark": "Elm Ward Library, north entrance",
+      "urgency": "high",
+      "rationale": "Blocks the only step-free entrance to a public service.",
+      "status": "in_progress",
+      "reportCount": 2,
+      "assignee": "Diego M.",
+      "firstResponseMinutes": 45,
+      "followUpInDays": -1
+    },
+    {
+      "ref": "CP-2204",
+      "minutesAgo": 300,
+      "rawText": "three streetlights are out on elm walk, very dark after 8pm",
+      "title": "Streetlights out along Elm Walk",
+      "categoryId": "safety",
+      "zoneId": "elm",
+      "landmark": "Elm Walk between 2nd and 4th",
+      "urgency": "medium",
+      "rationale": "Reduced visibility on a pedestrian route; no immediate hazard reported.",
+      "status": "open",
+      "reportCount": 4,
+      "followUpInDays": 5
+    },
+    {
+      "ref": "CP-2206",
+      "minutesAgo": 620,
+      "rawText": "bin behind the market stalls is overflowing, bags on the ground",
+      "title": "Overflowing public bin behind market stalls",
+      "categoryId": "environment",
+      "zoneId": "stage-2",
+      "landmark": "Market Square, behind the stall row",
+      "urgency": "low",
+      "rationale": "Sanitation nuisance without an immediate health risk.",
+      "status": "open",
+      "reportCount": 2,
+      "stillVerifications": 2
+    },
+    {
+      "ref": "CP-2188",
+      "minutesAgo": 2880,
+      "rawText": "footbridge by the river is underwater, culvert completely blocked",
+      "title": "Blocked culvert flooding Riverside footbridge",
+      "categoryId": "infrastructure",
+      "zoneId": "riverside",
+      "landmark": "Culvert at the Riverside footbridge",
+      "urgency": "high",
+      "rationale": "Flooding cut off the footbridge, a key route for residents.",
+      "status": "resolved",
+      "reportCount": 5,
+      "assignee": "Amara K.",
+      "firstResponseMinutes": 35,
+      "resolvedMinutes": 300,
+      "resolutionNote": "Cleared the culvert with the youth volunteer crew; drainage restored and the bridge reopened the same evening.",
+      "fixedVerifications": 3
+    },
+    {
+      "ref": "CP-2171",
+      "minutesAgo": 4320,
+      "rawText": "big pothole in the maple street bike lane, nearly took me off my bike",
+      "title": "Deep pothole in Maple Street bike lane",
+      "categoryId": "infrastructure",
+      "zoneId": "elm",
+      "landmark": "Maple Street, outside the clinic",
+      "urgency": "medium",
+      "rationale": "A road defect that can cause injuries to cyclists.",
+      "status": "resolved",
+      "reportCount": 3,
+      "assignee": "Diego M.",
+      "firstResponseMinutes": 60,
+      "resolvedMinutes": 1440,
+      "resolutionNote": "Filled and levelled the pothole, then repainted the bike lane edge. The clinic confirmed no further complaints."
+    },
+    {
+      "ref": "CP-2150",
+      "minutesAgo": 5760,
+      "rawText": "northgate accessible entrance lift has been broken for days",
+      "title": "Broken lift at Northgate accessible entrance",
+      "categoryId": "accessibility",
+      "zoneId": "northgate",
+      "landmark": "Northgate hub, accessible entrance",
+      "urgency": "high",
+      "rationale": "Step-free access to the transit hub is unavailable.",
+      "status": "resolved",
+      "reportCount": 4,
+      "assignee": "Amara K.",
+      "firstResponseMinutes": 25,
+      "resolvedMinutes": 900,
+      "resolutionNote": "Lift serviced and back in use; the temporary ramp stayed in place until the inspection passed."
+    },
+    {
+      "ref": "CP-2210",
+      "minutesAgo": 65,
+      "rawText": "Maji yanapita kwenye mtaro hapa Riverside, daraja imejaa taka",
+      "title": "Floodwater and waste blocking the Riverside drain",
+      "categoryId": "infrastructure",
+      "zoneId": "riverside",
+      "landmark": "Riverside footbridge",
+      "urgency": "high",
+      "rationale": "A Swahili report describes floodwater and waste choking the drain beside a key footbridge.",
+      "status": "open",
+      "language": "sw",
+      "reportCount": 2
+    }
+  ]
+}
